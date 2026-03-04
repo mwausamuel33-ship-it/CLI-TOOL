@@ -11,7 +11,7 @@ try:
     from rich.table import Table
 
     console = Console()
-except Exception:  # pragma: no cover
+except Exception:
     console = None
     Table = None
 

@@ -43,6 +43,5 @@ class JSONStorage:
             try:
                 users.append(User.from_dict(item))
             except (KeyError, TypeError, ValueError):
-                # skip bad records instead of crashing whole load
                 continue
         return users
